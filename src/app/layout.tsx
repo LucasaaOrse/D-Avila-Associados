@@ -11,6 +11,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "D'Avila & Associados",
   description: "Advocacia estratégica e consultiva",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({
