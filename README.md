@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⚖️ D'Avila & Associados — Landing Page Jurídica Premium
 
-## Getting Started
+Uma landing page de alta conversão, performance e sofisticação desenvolvida para um escritório boutique de advocacia corporativa. O projeto foi projetado com uma estética premium (dark mode nativo, detalhes em dourado e tipografia fluida) e otimizado com foco rigoroso em engenharia de software voltada para o usuário final.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 📱 Diferenciais Técnicos & Mobile-First
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Este projeto não é apenas um layout bonito; ele foi construído pensando nas melhores práticas de desenvolvimento moderno:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* **Responsividade Cirúrgica:** Totalmente adaptado para dispositivos móveis, desde telas extremamente compactas (como o iPhone SE de 320px de largura) até monitores ultrawide. Elementos como botões que se empilham em telas menores, quebras de texto de segurança (`break-all`) para e-mails longos e grids flexíveis garantem um layout inquebrável.
+* **Arquitetura Modular (Clean Code):** O projeto foi completamente componentizado, aplicando o princípio de responsabilidade única. Dados textuais estáticos foram isolados em uma camada de dados dedicada (`src/data/`), separando o conteúdo da lógica visual das seções.
+* **Prevenção de Layout Shift (CLS):** Uso de propriedades como `shrink-0` em ícones dinâmicos para evitar oscilações visuais durante o carregamento ou renderização em telas menores.
+* **Estética Premium Estilizada:** Efeitos visuais avançados como gradientes de luz de fundo (`radial-gradient`), malhas de pontos sutis via CSS puro e animações de brilho dourado (`gold-shine`) que enriquecem a experiência do usuário sem comprometer a performance.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tecnologias Utilizadas
 
-To learn more about Next.js, take a look at the following resources:
+* **Framework:** [Next.js](https://nextjs.org/) (App Router)
+* **Biblioteca Visual:** [React](https://reactjs.org/)
+* **Estilização:** [Tailwind CSS v4](https://tailwindcss.com/) (Uso nativo de variáveis CSS de nova geração e `@theme inline`)
+* **Ícones:** [Lucide React](https://lucide.dev/)
+* **Componentes Core:** Componentes customizados e otimizados (`PremiumCard`, `AnimatedText`, `FadeSection`)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📂 Estrutura do Projeto
 
-## Deploy on Vercel
+A organização de pastas segue os padrões de escalabilidade e fácil manutenção:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+src/
+├── data/
+│   └── landing-data.ts           # Centralização de textos, métricas e frentes de atuação
+├── components/
+│   ├── ui/
+│   │   └── section-title.tsx     # Componente atômico para títulos de seção padronizados
+│   └── sections/                 # Seções modulares da página
+│       ├── hero.tsx
+│       ├── areas.tsx
+│       ├── features-methodology.tsx
+│       └── contact.tsx
+└── app/
+    └── page.tsx                  # Ponto de entrada limpo e declarativo da aplicação
